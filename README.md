@@ -8,6 +8,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Vazirmatn&size=24&duration=3000&pause=800&color=F5B041&center=true&vCenter=true&width=600&lines=Vibe+Coder;Building+privacy+tools;Creator+of+Khras)](https://github.com/Hamedshahi5)
 
 [![GitHub followers](https://img.shields.io/github/followers/Hamedshahi5?style=for-the-badge&color=f5b041&labelColor=111111)](https://github.com/Hamedshahi5)
+[![Telegram](https://img.shields.io/badge/Telegram-@Hb4731-111111?style=for-the-badge&logo=telegram&logoColor=f5b041)](https://t.me/Hb4731)
 [![Khras](https://img.shields.io/badge/Khras-تماس_گروهی_رمزنگاری‌شده-f5b041?style=for-the-badge&labelColor=111111)](https://github.com/Hamedshahi5/khras)
 
 </div>

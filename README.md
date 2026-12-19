@@ -1,16 +1,36 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Hamedshahi5/Hamedshahi5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# سلام، من حامد شاهیم 👋
 
-Here are some ideas to get you started:
+### توسعه‌دهنده‌ی وب و سازنده‌ی ابزارهای آزاد
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![GitHub followers](https://img.shields.io/github/followers/Hamedshahi5?style=for-the-badge&color=f5b041&labelColor=111111)](https://github.com/Hamedshahi5)
+[![Khras](https://img.shields.io/badge/Khras-تماس_گروهی_رمزنگاری‌شده-f5b041?style=for-the-badge&labelColor=111111)](https://github.com/Hamedshahi5/khras)
+
+</div>
+
+## درباره‌ی من
+
+- 🛠️ روی ابزارهای وب آزاد و کاربردی کار می‌کنم
+- 🔐 به حریم خصوصی و رمزنگاری سرتاسری علاقه دارم
+- 🌍 فارسی‌زبانم و برای کاربرهای فارسی‌زبان می‌سازم
+
+## پروژه‌ی برگزیده
+
+### [خراس — Khras](https://github.com/Hamedshahi5/khras)
+تماس گروهی صوتی و تصویری روی Cloudflare Workers و Realtime SFU، با تأیید تلگرام، رمزنگاری سرتاسری دوره‌ای برای رسانه و چت، پیام خصوصی و صوتی، رمز اتاق و سقف مصرف.
+
+## مهارت‌ها
+
+![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=f5b041)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-111111?style=for-the-badge&logo=cloudflare&logoColor=f5b041)
+![WebRTC](https://img.shields.io/badge/WebRTC-111111?style=for-the-badge&logo=webrtc&logoColor=f5b041)
+![Telegram Bots](https://img.shields.io/badge/Telegram_Bots-111111?style=for-the-badge&logo=telegram&logoColor=f5b041)
+![HTML5](https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=f5b041)
+![CSS3](https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=f5b041)
+
+<div align="center">
+
+![آمار گیت‌هاب](https://github-readme-stats.vercel.app/api?username=Hamedshahi5&show_icons=true&theme=dark&title_color=f5b041&icon_color=f5b041&text_color=eeeeee&bg_color=111111)
+
+</div>

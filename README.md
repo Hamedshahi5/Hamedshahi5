@@ -5,7 +5,7 @@
 
 # سلام، من حامد شاهیم 👋
 
-### توسعه‌دهنده‌ی وب و سازنده‌ی ابزارهای آزاد
+### وایب‌کدر و سازنده‌ی ابزارهای آزاد با هوش مصنوعی
 
 [![GitHub followers](https://img.shields.io/github/followers/Hamedshahi5?style=for-the-badge&color=f5b041&labelColor=111111)](https://github.com/Hamedshahi5)
 [![Khras](https://img.shields.io/badge/Khras-تماس_گروهی_رمزنگاری‌شده-f5b041?style=for-the-badge&labelColor=111111)](https://github.com/Hamedshahi5/khras)
@@ -14,7 +14,7 @@
 
 ## درباره‌ی من
 
-- 🛠️ روی ابزارهای وب آزاد و کاربردی کار می‌کنم
+- 🎧 وایب‌کدینگ می‌کنم؛ ایده رو با هوش مصنوعی به محصول واقعی تبدیل می‌کنم
 - 🔐 به حریم خصوصی و رمزنگاری سرتاسری علاقه دارم
 - 🌍 فارسی‌زبانم و برای کاربرهای فارسی‌زبان می‌سازم
 

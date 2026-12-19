@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0a0a0a"/><stop offset="1" stop-color="#241a05"/></linearGradient></defs>
+<rect width="1200" height="300" fill="url(#g)"/>
+<circle cx="1050" cy="60" r="140" fill="#f5b041" opacity="0.12"/>
+<circle cx="120" cy="270" r="110" fill="#f5b041" opacity="0.08"/>
+<text x="600" y="135" text-anchor="middle" font-family="sans-serif" font-size="64" font-weight="bold" fill="#f5b041">Hamed Shahi</text>
+<text x="600" y="190" text-anchor="middle" font-family="sans-serif" font-size="30" fill="#eeeeee">Web Developer · Privacy Tools · Khras</text>
+<g fill="#f5b041">
+<rect x="430" y="225" width="8" height="28" rx="4"/><rect x="455" y="215" width="8" height="48" rx="4"/>
+<rect x="480" y="205" width="8" height="68" rx="4"/><rect x="505" y="220" width="8" height="38" rx="4"/>
+<rect x="530" y="210" width="8" height="58" rx="4"/><rect x="555" y="228" width="8" height="22" rx="4"/>
+<rect x="580" y="200" width="8" height="78" rx="4"/><rect x="605" y="218" width="8" height="42" rx="4"/>
+<rect x="630" y="208" width="8" height="62" rx="4"/><rect x="655" y="224" width="8" height="30" rx="4"/>
+<rect x="680" y="214" width="8" height="50" rx="4"/><rect x="705" y="230" width="8" height="18" rx="4"/>
+</g></svg>

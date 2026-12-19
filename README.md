@@ -5,7 +5,7 @@
 
 # سلام، من حامد شاهیم 👋
 
-### وایب‌کدر و سازنده‌ی ابزارهای آزاد با هوش مصنوعی
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Vazirmatn&size=24&duration=3000&pause=800&color=F5B041&center=true&vCenter=true&width=600&lines=Vibe+Coder;Building+privacy+tools;Creator+of+Khras)](https://github.com/Hamedshahi5)
 
 [![GitHub followers](https://img.shields.io/github/followers/Hamedshahi5?style=for-the-badge&color=f5b041&labelColor=111111)](https://github.com/Hamedshahi5)
 [![Khras](https://img.shields.io/badge/Khras-تماس_گروهی_رمزنگاری‌شده-f5b041?style=for-the-badge&labelColor=111111)](https://github.com/Hamedshahi5/khras)
@@ -42,5 +42,11 @@
 <img src="https://streak-stats.demolab.com?user=Hamedshahi5&theme=dark&background=111111&ring=f5b041&fire=f5b041&currStreakLabel=f5b041" alt="استریک" />
 
 ![زبان‌های برتر](https://github-readme-stats.vercel.app/api/top-langs/?username=Hamedshahi5&layout=compact&theme=dark&title_color=f5b041&text_color=eeeeee&bg_color=111111)
+
+![جام‌ها](https://github-profile-trophy.vercel.app/?username=Hamedshahi5&theme=darkhub&no-frame=true&column=6)
+
+![بازدید پروفایل](https://komarev.com/ghpvc/?username=Hamedshahi5&color=f5b041&style=for-the-badge&label=Profile+Views)
+
+![مار مشارکت‌ها](https://raw.githubusercontent.com/Hamedshahi5/Hamedshahi5/output/github-snake-dark.svg)
 
 </div>

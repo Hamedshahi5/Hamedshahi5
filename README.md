@@ -1,5 +1,8 @@
 <div align="center">
 
+![بنر](banner.svg)
+
+
 # سلام، من حامد شاهیم 👋
 
 ### توسعه‌دهنده‌ی وب و سازنده‌ی ابزارهای آزاد
@@ -35,5 +38,9 @@
 <div align="center">
 
 ![آمار گیت‌هاب](https://github-readme-stats.vercel.app/api?username=Hamedshahi5&show_icons=true&theme=dark&title_color=f5b041&icon_color=f5b041&text_color=eeeeee&bg_color=111111)
+
+<img src="https://streak-stats.demolab.com?user=Hamedshahi5&theme=dark&background=111111&ring=f5b041&fire=f5b041&currStreakLabel=f5b041" alt="استریک" />
+
+![زبان‌های برتر](https://github-readme-stats.vercel.app/api/top-langs/?username=Hamedshahi5&layout=compact&theme=dark&title_color=f5b041&text_color=eeeeee&bg_color=111111)
 
 </div>

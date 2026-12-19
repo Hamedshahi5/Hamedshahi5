@@ -20,6 +20,9 @@
 ### [خراس — Khras](https://github.com/Hamedshahi5/khras)
 تماس گروهی صوتی و تصویری روی Cloudflare Workers و Realtime SFU، با تأیید تلگرام، رمزنگاری سرتاسری دوره‌ای برای رسانه و چت، پیام خصوصی و صوتی، رمز اتاق و سقف مصرف.
 
+
+> خراس بر پایه‌ی پروژه‌ی متن‌باز [SPARKY-CR/khras](https://github.com/SPARKY-CR/khras) ساخته شده؛ ممنون از سازنده‌ی اصلی‌اش 🙏
+
 ## مهارت‌ها
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=f5b041)

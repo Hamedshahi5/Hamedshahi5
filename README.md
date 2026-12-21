@@ -27,6 +27,10 @@
 
 > خراس بر پایه‌ی پروژه‌ی متن‌باز [SPARKY-CR/khras](https://github.com/SPARKY-CR/khras) ساخته شده؛ ممنون از سازنده‌ی اصلی‌اش 🙏
 
+### 🎲 دوز نه‌تایی — Morris
+بازی کلاسیک آسیاب به‌صورت ربات تلگرام: آنلاین دونفره با چت زنده، دونفره روی یک گوشی و بازی با هوش مصنوعی؛ فارسی و انگلیسی، بدون نصب.
+🌐 [سایت معرفی](https://hamedshahi5.github.io/morris-site/) · 🤖 [ربات بازی](https://t.me/MorrisGameBot)
+
 ## مهارت‌ها
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=f5b041)

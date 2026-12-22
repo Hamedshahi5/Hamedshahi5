@@ -29,7 +29,7 @@
 
 ### 🎲 دوز نه‌تایی — Morris
 بازی کلاسیک آسیاب به‌صورت ربات تلگرام: آنلاین دونفره با چت زنده، دونفره روی یک گوشی و بازی با هوش مصنوعی؛ فارسی و انگلیسی، بدون نصب.
-🌐 [سایت معرفی](https://hamedshahi5.github.io/morris-site/) · 🤖 [ربات بازی](https://t.me/MorrisGameBot)
+🌐 [سایت معرفی](https://hamedshahi5.github.io/morris-site/) · 🤖 [ربات بازی در تلگرام](https://t.me/MorrisGameBot) · 🎮 [بازی در مرورگر](https://hamedshahi5.github.io/morris/) · 💻 [کد بازی](https://github.com/Hamedshahi5/morris)
 
 ## مهارت‌ها
 
